@@ -18,7 +18,7 @@ The majority of the work in supporting DirectML in TensorFlow is implementing *o
 
 Gaps in op coverage ultimately result in poor performance, since TF will (in most cases) fall back to executing an unimplemented op on a lower priority device like the CPU. This may stall the GPU pipeline and result in extra copies between system memory and dedicated hardware memory; depending on how often this occurs, it can actually be *slower* to run on hardware than to simply keep everything local to the CPU. It's absolutely critical to avoid bouncing between CPU and DirectML devices, so this work tends to take priority over almost all other features. **As of today, DirectML implements ~420 operators.**
 
-You can find an overview of the specific ops we're planning to implement next in the [Operator Roadmap wiki page](https://github.com/microsoft/tensorflow-directml/wiki/Operator-Roadmap). We try to focus on the ops that are frequently used, critical for perf, and have a reasonable mapping to DirectML APIs.
+You can find an overview of the specific ops we're planning to implement next in the [Operator Roadmap wiki page](https://github.com/microsoft/tensorflow-directml/wiki/Roadmap-(Operators)). We try to focus on the ops that are frequently used, critical for perf, and have a reasonable mapping to DirectML APIs.
 
 # Performance Optimizations
 
