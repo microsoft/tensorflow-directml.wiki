@@ -9,3 +9,4 @@ Welcome to the tensorflow-directml wiki!
 
 - [Troubleshooting GPU timeouts](https://github.com/microsoft/tensorflow-directml/blob/directml/tensorflow/docs/Troubleshooting-Timeouts.md)
 - [DirectML Backend Overview](https://github.com/microsoft/tensorflow-directml/wiki/DirectML-Backend-Overview)
+- [Building TensorFlow with DirectML](https://github.com/microsoft/tensorflow-directml/blob/directml/BUILD.md)
