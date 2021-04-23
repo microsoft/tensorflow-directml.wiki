@@ -274,13 +274,13 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | TensorListStack                           | functional   | ✅                                                                |
 | Unstage                                   | functional   | ✅                                                                |
 | While                                     | functional   | ✅                                                                |
-| AdjustContrast                            | image        | 🚧 (Spring 2021)                                                  |
+| AdjustContrast                            | image        | ✅                                                                |
 | AdjustContrastv2                          | image        | ✅                                                                |
 | AdjustHue                                 | image        | ✅                                                                |
 | AdjustSaturation                          | image        | ✅                                                                |
-| CropAndResize                             | image        | 🚧 (Spring 2021)                                                  |
-| CropAndResizeGradBoxes                    | image        | 🚧 (Spring 2021)                                                  |
-| CropAndResizeGradImage                    | image        | 🚧 (Spring 2021)                                                  |
+| CropAndResize                             | image        | 🚧 (Summer 2021)                                                  |
+| CropAndResizeGradBoxes                    | image        | 🚧 (Summer 2021)                                                  |
+| CropAndResizeGradImage                    | image        | 🚧 (Summer 2021)                                                  |
 | HSVToRGB                                  | image        | ✅                                                                |
 | NonMaxSuppressionV2                       | image        | ❌ (Future: Usage, Cost)                                          |
 | NonMaxSuppressionV3                       | image        | ❌ (Future: Usage, Cost)                                          |
@@ -324,7 +324,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Asin                                      | math         | ✅                                                                |
 | Asinh                                     | math         | ✅                                                                |
 | Atan                                      | math         | ✅                                                                |
-| Atan2                                     | math         | 🚧 (Spring 2021)                                                  |
+| Atan2                                     | math         | ✅                                                                |
 | Atanh                                     | math         | ✅                                                                |
 | BatchMatMul                               | math         | ✅                                                                |
 | BatchMatMulV2                             | math         | ✅                                                                |
@@ -333,11 +333,11 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Cast                                      | math         | ✅                                                                |
 | Ceil                                      | math         | ✅                                                                |
 | ClipByValue                               | math         | ✅                                                                |
-| CompareAndBitpack                         | math         | 🚧 (Spring 2021)                                                  |
+| CompareAndBitpack                         | math         | ✅                                                                |
 | Cos                                       | math         | ✅                                                                |
 | Cosh                                      | math         | ✅                                                                |
-| Cross                                     | math         | 🚧 (Spring 2021)                                                  |
-| Cumprod                                   | math         | 🚧 (Spring 2021)                                                  |
+| Cross                                     | math         | ✅                                                                |
+| Cumprod                                   | math         | ✅                                                                |
 | Cumsum                                    | math         | ✅                                                                |
 | CumulativeLogsumexp                       | math         | ❌ (Future: Usage, Cost)                                          |
 | Div                                       | math         | ✅                                                                |
@@ -345,7 +345,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Equal                                     | math         | ✅                                                                |
 | Erf                                       | math         | ✅                                                                |
 | Erfc                                      | math         | ✅                                                                |
-| EuclideanNorm                             | math         | 🚧 (Spring 2021)                                                  |
+| EuclideanNorm                             | math         | ✅                                                                |
 | Exp                                       | math         | ✅                                                                |
 | Expm1                                     | math         | ✅                                                                |
 | Floor                                     | math         | ✅                                                                |
@@ -355,7 +355,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | GreaterEqual                              | math         | ✅                                                                |
 | HistogramFixedWidth                       | math         | ❌ (Future: Usage, Cost)                                          |
 | Inv                                       | math         | ✅                                                                |
-| InvGrad                                   | math         | 🚧 (Spring 2021)                                                  |
+| InvGrad                                   | math         | ✅                                                                |
 | IsFinite                                  | math         | ✅                                                                |
 | IsInf                                     | math         | ✅                                                                |
 | IsNan                                     | math         | ✅                                                                |
@@ -385,10 +385,10 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | RealDiv                                   | math         | ✅                                                                |
 | Reciprocal                                | math         | ✅                                                                |
 | ReciprocalGrad                            | math         | ✅                                                                |
-| Rint                                      | math         | 🚧 (Spring 2021)                                                  |
+| Rint                                      | math         | ✅                                                                |
 | Round                                     | math         | ✅                                                                |
 | Rsqrt                                     | math         | ✅                                                                |
-| RsqrtGrad                                 | math         | 🚧 (Spring 2021)                                                  |
+| RsqrtGrad                                 | math         | ✅                                                                |
 | SegmentSum                                | math         | ❌ (Future: Generality, Cost)                                     |
 | Select                                    | math         | ✅                                                                |
 | SelectV2                                  | math         | ✅                                                                |
@@ -398,7 +398,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Sin                                       | math         | ✅                                                                |
 | Sinh                                      | math         | ✅                                                                |
 | Sqrt                                      | math         | ✅                                                                |
-| SqrtGrad                                  | math         | 🚧 (Spring 2021)                                                  |
+| SqrtGrad                                  | math         | ✅                                                                |
 | Square                                    | math         | ✅                                                                |
 | SquaredDifference                         | math         | ✅                                                                |
 | Sub                                       | math         | ✅                                                                |
@@ -406,7 +406,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Tan                                       | math         | ✅                                                                |
 | Tanh                                      | math         | ✅                                                                |
 | TanhGrad                                  | math         | ✅                                                                |
-| TruncateDiv                               | math         | 🚧 (Spring 2021)                                                  |
+| TruncateDiv                               | math         | ✅                                                                |
 | TruncateMod                               | math         | ✅                                                                |
 | UnsortedSegmentMax                        | math         | ❌ (Future: Generality, Cost)                                     |
 | UnsortedSegmentMin                        | math         | ❌ (Future: Generality, Cost, Usage)                              |
@@ -428,19 +428,19 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Conv2D                                    | nn           | ✅                                                                |
 | Conv2DBackpropFilter                      | nn           | ✅                                                                |
 | Conv2DBackpropInput                       | nn           | ✅                                                                |
-| Conv3D                                    | nn           | 🚧 (Spring 2021)                                                  |
-| Conv3DBackpropFilter                      | nn           | 🚧 (Spring 2021)                                                  |
-| Conv3DBackpropFilterV2                    | nn           | 🚧 (Spring 2021)                                                  |
-| Conv3DBackpropInput                       | nn           | 🚧 (Spring 2021)                                                  |
-| Conv3DBackpropInputV2                     | nn           | 🚧 (Spring 2021)                                                  |
+| Conv3D                                    | nn           | ✅                                                                |
+| Conv3DBackpropFilter                      | nn           | ✅                                                                |
+| Conv3DBackpropFilterV2                    | nn           | ✅                                                                |
+| Conv3DBackpropInput                       | nn           | ✅                                                                |
+| Conv3DBackpropInputV2                     | nn           | ✅                                                                |
 | DataFormatDimMap                          | nn           | ✅                                                                |
 | DataFormatVecPermute                      | nn           | ✅                                                                |
 | DepthwiseConv2dNative                     | nn           | ✅                                                                |
-| DepthwiseConv2dNativeBackpropFilter       | nn           | 🚧 (Spring 2021)                                                  |
-| DepthwiseConv2dNativeBackpropInput        | nn           | 🚧 (Spring 2021)                                                  |
-| Dilation2D                                | nn           | 🚧 (Spring 2021)                                                  |
-| Dilation2DBackpropFilter                  | nn           | 🚧 (Spring 2021)                                                  |
-| Dilation2DBackpropInput                   | nn           | 🚧 (Spring 2021)                                                  |
+| DepthwiseConv2dNativeBackpropFilter       | nn           | ✅                                                                |
+| DepthwiseConv2dNativeBackpropInput        | nn           | ✅                                                                |
+| Dilation2D                                | nn           | ❌ (Future: Usage, Cost)                                          |
+| Dilation2DBackpropFilter                  | nn           | ❌ (Future: Usage, Cost)                                          |
+| Dilation2DBackpropInput                   | nn           | ❌ (Future: Usage, Cost)                                          |
 | Elu                                       | nn           | ✅                                                                |
 | EluGrad                                   | nn           | ✅                                                                |
 | FusedBatchNorm                            | nn           | ✅                                                                |
@@ -449,25 +449,25 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | FusedBatchNormGradV3                      | nn           | ✅                                                                |
 | FusedBatchNormV2                          | nn           | ✅                                                                |
 | FusedBatchNormV3                          | nn           | ✅                                                                |
-| InTopKV2                                  | nn           | 🚧 (Spring 2021)                                                  |
+| InTopKV2                                  | nn           | ❌ (Future: Usage, Cost)                                          |
 | L2Loss                                    | nn           | ✅                                                                |
 | LeakyRelu                                 | nn           | ✅                                                                |
 | LeakyReluGrad                             | nn           | ✅                                                                |
 | LogSoftmax                                | nn           | ✅                                                                |
 | LRN                                       | nn           | ✅                                                                |
-| LRNGrad                                   | nn           | 🚧 (Spring 2021)                                                  |
+| LRNGrad                                   | nn           | ✅                                                                |
 | MaxPool                                   | nn           | ✅                                                                |
 | MaxPool3D                                 | nn           | ✅                                                                |
-| MaxPool3DGrad                             | nn           | 🚧 (Spring 2021)                                                  |
+| MaxPool3DGrad                             | nn           | 🚧 (Summer 2021)                                                  |
 | MaxPool3DGradGrad                         | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolGrad                               | nn           | ✅                                                                |
 | MaxPoolGradGrad                           | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolGradGradV2                         | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolGradGradWithArgmax                 | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolGradV2                             | nn           | ✅                                                                |
-| MaxPoolGradWithArgmax                     | nn           | 🚧 (Spring 2021)                                                  |
+| MaxPoolGradWithArgmax                     | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolV2                                 | nn           | ✅                                                                |
-| MaxPoolWithArgmax                         | nn           | 🚧 (Spring 2021)                                                  |
+| MaxPoolWithArgmax                         | nn           | ❌ (Future: Usage, Cost)                                          |
 | Relu                                      | nn           | ✅                                                                |
 | Relu6                                     | nn           | ✅                                                                |
 | Relu6Grad                                 | nn           | ✅                                                                |
@@ -495,19 +495,19 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | Multinomial                               | random       | ❌ (Future: Cost, Performance (amortizable)                       |
 | ParameterizedTruncatedNormal              | random       | ❌ (Future: Cost, Performance (amortizable)                       |
 | RandomGammaGrad                           | random       | ❌ (Future: Cost, Performance (amortizable)                       |
-| RandomStandardNormal                      | random       | 🚧 (Spring 2021)                                                  |
+| RandomStandardNormal                      | random       | ❌ (Future: Cost, Performance (amortizable)                       |
 | RandomUniform                             | random       | ✅                                                                |
-| RandomUniformInt                          | random       | 🚧 (Spring 2021)                                                  |
-| RngSkip                                   | random       | 🚧 (Spring 2021)                                                  |
-| StatefulStandardNormalV2                  | random       | 🚧 (Spring 2021)                                                  |
+| RandomUniformInt                          | random       | ✅                                                                |
+| RngSkip                                   | random       | ❌ (Future: Cost, Performance (amortizable))                      |
+| StatefulStandardNormalV2                  | random       | ❌ (Future: Cost, Performance (amortizable))                      |
 | StatefulTruncatedNormal                   | random       | ❌ (Future: Cost, Performance (amortizable))                      |
-| StatefulUniform                           | random       | 🚧 (Spring 2021)                                                  |
-| StatefulUniformFullInt                    | random       | 🚧 (Spring 2021)                                                  |
-| StatefulUniformInt                        | random       | 🚧 (Spring 2021)                                                  |
+| StatefulUniform                           | random       | ❌ (Future: Cost, Performance (amortizable))                      |
+| StatefulUniformFullInt                    | random       | ❌ (Future: Cost, Performance (amortizable))                      |
+| StatefulUniformInt                        | random       | ❌ (Future: Cost, Performance (amortizable))                      |
 | StatelessMultinomial                      | random       | ❌ (Future: Cost, Performance (amortizable))                      |
-| StatelessRandomNormal                     | random       | 🚧 (Spring 2021)                                                  |
+| StatelessRandomNormal                     | random       | ❌ (Future: Cost, Performance (amortizable))                      |
 | StatelessRandomUniform                    | random       | ✅                                                                |
-| StatelessRandomUniformInt                 | random       | 🚧 (Spring 2021)                                                  |
+| StatelessRandomUniformInt                 | random       | ✅                                                                |
 | StatelessTruncatedNormal                  | random       | ❌ (Future: Cost, Performance (amortizable))                      |
 | TruncatedNormal                           | random       | ❌ (Future: Cost, Performance (amortizable))                      |
 | BlockLSTM                                 | rnn          | ✅                                                                |
@@ -563,29 +563,29 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | MutexV2                                   | state        | ✅                                                                |
 | ReadVariableOp                            | state        | ✅                                                                |
 | ResourceGather                            | state        | ✅                                                                |
-| ResourceGatherNd                          | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterAdd                        | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterDiv                        | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterMax                        | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterMin                        | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterMul                        | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterNdAdd                      | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterNdSub                      | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterNdUpdate                   | state        | 🚧 (Spring 2021)                                                  |
-| ResourceScatterSub                        | state        | 🚧 (Spring 2021)                                                  |
+| ResourceGatherNd                          | state        | ✅                                                                |
+| ResourceScatterAdd                        | state        | ✅                                                                |
+| ResourceScatterDiv                        | state        | ✅                                                                |
+| ResourceScatterMax                        | state        | ✅                                                                |
+| ResourceScatterMin                        | state        | ✅                                                                |
+| ResourceScatterMul                        | state        | ✅                                                                |
+| ResourceScatterNdAdd                      | state        | 🚧 (Summer 2021)                                                  |
+| ResourceScatterNdSub                      | state        | 🚧 (Summer 2021)                                                  |
+| ResourceScatterNdUpdate                   | state        | ✅                                                                |
+| ResourceScatterSub                        | state        | ✅                                                                |
 | ResourceScatterUpdate                     | state        | ✅                                                                |
-| ScatterAdd                                | state        | 🚧 (Spring 2021)                                                  |
-| ScatterDiv                                | state        | 🚧 (Spring 2021)                                                  |
-| ScatterMax                                | state        | 🚧 (Spring 2021)                                                  |
-| ScatterMin                                | state        | 🚧 (Spring 2021)                                                  |
-| ScatterMul                                | state        | 🚧 (Spring 2021)                                                  |
+| ScatterAdd                                | state        | ✅                                                                |
+| ScatterDiv                                | state        | ✅                                                                |
+| ScatterMax                                | state        | ✅                                                                |
+| ScatterMin                                | state        | ✅                                                                |
+| ScatterMul                                | state        | ✅                                                                |
 | ScatterNd                                 | state        | ✅                                                                |
-| ScatterNdAdd                              | state        | 🚧 (Spring 2021)                                                  |
-| ScatterNdNonAliasingAdd                   | state        | 🚧 (Spring 2021)                                                  |
-| ScatterNdSub                              | state        | 🚧 (Spring 2021)                                                  |
-| ScatterNdUpdate                           | state        | 🚧 (Spring 2021)                                                  |
-| ScatterSub                                | state        | 🚧 (Spring 2021)                                                  |
-| ScatterUpdate                             | state        | 🚧 (Spring 2021)                                                  |
+| ScatterNdAdd                              | state        | 🚧 (Summer 2021)                                                  |
+| ScatterNdNonAliasingAdd                   | state        | 🚧 (Summer 2021)                                                  |
+| ScatterNdSub                              | state        | 🚧 (Summer 2021)                                                  |
+| ScatterNdUpdate                           | state        | ✅                                                                |
+| ScatterSub                                | state        | ✅                                                                |
+| ScatterUpdate                             | state        | ✅                                                                |
 | TemporaryVariable                         | state        | ✅                                                                |
 | VarHandleOp                               | state        | ✅                                                                |
 | Variable                                  | state        | ✅                                                                |
