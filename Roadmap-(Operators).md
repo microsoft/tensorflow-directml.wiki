@@ -6,7 +6,7 @@ With TensorFlow-DirectML, our goal is to have largely equivalent operator covera
 - **Domain**: the op belongs to a set of ops that target a domain we don't intend to support at the moment.
 - **Generality**: the op is unique to TensorFlow, not suitable for a DirectML API, but not easily implementable with a composition of existing APIs.
 
-This prioritization may change, but we hope it's useful in highlighting the specific functionality we intend to light up over the coming months. Not all ops are equally important to accelerate, and it's definitely not required to reach 100% parity with the CPU; even the GPU device only implements a little over half (~600) of the total number of ops (~1100). As of today, DirectML implements ~430 ops.
+This prioritization may change, but we hope it's useful in highlighting the specific functionality we intend to light up over the coming months. Not all ops are equally important to accelerate, and it's definitely not required to reach 100% parity with the CPU; even the GPU device only implements a little over half (~600) of the total number of ops (~1100). As of today, DirectML implements ~480 ops.
 
 # Operators
 
@@ -278,9 +278,9 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | AdjustContrastv2                          | image        | ✅                                                                |
 | AdjustHue                                 | image        | ✅                                                                |
 | AdjustSaturation                          | image        | ✅                                                                |
-| CropAndResize                             | image        | 🚧 (Summer 2021)                                                  |
-| CropAndResizeGradBoxes                    | image        | 🚧 (Summer 2021)                                                  |
-| CropAndResizeGradImage                    | image        | 🚧 (Summer 2021)                                                  |
+| CropAndResize                             | image        | ✅                                                                |
+| CropAndResizeGradBoxes                    | image        | ✅                                                                |
+| CropAndResizeGradImage                    | image        | ✅                                                                |
 | HSVToRGB                                  | image        | ✅                                                                |
 | NonMaxSuppressionV2                       | image        | ❌ (Future: Usage, Cost)                                          |
 | NonMaxSuppressionV3                       | image        | ❌ (Future: Usage, Cost)                                          |
@@ -458,7 +458,7 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | LRNGrad                                   | nn           | ✅                                                                |
 | MaxPool                                   | nn           | ✅                                                                |
 | MaxPool3D                                 | nn           | ✅                                                                |
-| MaxPool3DGrad                             | nn           | 🚧 (Summer 2021)                                                  |
+| MaxPool3DGrad                             | nn           | ✅                                                                |
 | MaxPool3DGradGrad                         | nn           | ❌ (Future: Usage, Cost)                                          |
 | MaxPoolGrad                               | nn           | ✅                                                                |
 | MaxPoolGradGrad                           | nn           | ❌ (Future: Usage, Cost)                                          |
@@ -569,8 +569,8 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | ResourceScatterMax                        | state        | ✅                                                                |
 | ResourceScatterMin                        | state        | ✅                                                                |
 | ResourceScatterMul                        | state        | ✅                                                                |
-| ResourceScatterNdAdd                      | state        | 🚧 (Summer 2021)                                                  |
-| ResourceScatterNdSub                      | state        | 🚧 (Summer 2021)                                                  |
+| ResourceScatterNdAdd                      | state        | ✅                                                                |
+| ResourceScatterNdSub                      | state        | ✅                                                                |
 | ResourceScatterNdUpdate                   | state        | ✅                                                                |
 | ResourceScatterSub                        | state        | ✅                                                                |
 | ResourceScatterUpdate                     | state        | ✅                                                                |
@@ -580,9 +580,9 @@ The table below comprises all of the TF operators that have at least one GPU ker
 | ScatterMin                                | state        | ✅                                                                |
 | ScatterMul                                | state        | ✅                                                                |
 | ScatterNd                                 | state        | ✅                                                                |
-| ScatterNdAdd                              | state        | 🚧 (Summer 2021)                                                  |
-| ScatterNdNonAliasingAdd                   | state        | 🚧 (Summer 2021)                                                  |
-| ScatterNdSub                              | state        | 🚧 (Summer 2021)                                                  |
+| ScatterNdAdd                              | state        | ✅                                                                |
+| ScatterNdNonAliasingAdd                   | state        | ✅                                                                |
+| ScatterNdSub                              | state        | ✅                                                                |
 | ScatterNdUpdate                           | state        | ✅                                                                |
 | ScatterSub                                | state        | ✅                                                                |
 | ScatterUpdate                             | state        | ✅                                                                |
